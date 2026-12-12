@@ -1,0 +1,16 @@
+:root{--ink:#15141a;--navy:#22324a;--card:#fff;color-scheme:light}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#2a2630;overflow:hidden;font-family:Roboto,system-ui,sans-serif;color:var(--ink)}
+body{display:flex;align-items:center;justify-content:center}
+#game{position:relative;touch-action:none;user-select:none;-webkit-user-select:none;overflow:hidden}
+canvas{display:block;width:100%;height:100%}
+button,label.btn{font:500 17px Roboto,system-ui,sans-serif;cursor:pointer;border:0}
+.hud{position:absolute;display:flex;align-items:center;justify-content:center;width:44px;height:44px;color:#fff;top:11%}
+#quit{left:4%;top:6%;border-radius:50%;background:#8b8791;font-size:24px}
+#pause{right:3%;border-radius:11px;background:var(--navy);letter-spacing:-1px;font-weight:700}
+.screen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:rgba(236,220,228,.93);text-align:center;padding:24px}
+.screen h1{font-size:34px}.screen p{max-width:290px;line-height:1.45}
+.screen .btn{width:230px;padding:13px;border-radius:12px;background:var(--card);color:var(--ink);display:block}
+.screen .main{background:var(--navy);color:#fff}
+[hidden]{display:none!important}
+button:focus-visible,label:focus-within{outline:3px solid #e8743b}

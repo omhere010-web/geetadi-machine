@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mosquito Night</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="game">
+<canvas id="c" aria-label="Game area. Drag to aim, release to shoot."></canvas>
+<button class="hud" id="quit" aria-label="Quit to menu">×</button>
+<button class="hud" id="pause" aria-label="Pause">❚❚</button>
+<div class="screen" id="menu">
+ <h1>Mosquito Night</h1>
+ <p>Drag back from the bed to aim, then let go to zap. Three bites and the night is lost.</p>
+ <button class="btn main" data-a="start">Start night 1</button>
+ <button class="btn" data-a="aim"></button>
+ <button class="btn" data-a="sound"></button>
+ <label class="btn">Use a face photo<input type="file" id="photo" accept="image/*" hidden></label>
+</div>
+<div class="screen" id="paused" hidden><h1>Paused</h1>
+ <button class="btn main" data-a="resume">Resume</button><button class="btn" data-a="restart">Restart night</button><button class="btn" data-a="sound"></button><button class="btn" data-a="menu">Main menu</button></div>
+<div class="screen" id="over" hidden><h1>Bitten!</h1><p id="overText"></p>
+ <button class="btn main" data-a="restart">Try again</button><button class="btn" data-a="menu">Main menu</button></div>
+<div class="screen" id="win" hidden><h1>Good morning!</h1><p id="winText"></p>
+ <button class="btn main" data-a="next">Next night</button><button class="btn" data-a="menu">Main menu</button></div>
+</div>
+<script src="game.js"></script></body></html>
